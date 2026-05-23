@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
 authors = [
-    { name = "Rajkishor Yadav", email = "rajkishor.yadav@example.com" }
+    { name = "Rajkishor Yadav", email = "rajky1976@gmail.com" }
 ]
 keywords = ["llm", "agents", "observability", "opentelemetry", "langgraph", "tracing"]
 classifiers = [
